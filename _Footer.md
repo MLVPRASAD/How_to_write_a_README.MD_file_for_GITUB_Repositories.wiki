@@ -1,8 +1,8 @@
 # LINKEDIN ID :
 ` https://www.linkedin.com/in/mlvprasad/  `
-## EMAIL ID :
+# EMAIL ID :
 `IAMPRASAD23@GMAIL.COM `
-### KAGGLE ID :
+# KAGGLE ID :
 https://www.kaggle.com/mlvprasad
-### PHONE : 
+# PHONE : 
 +91 7680896860
